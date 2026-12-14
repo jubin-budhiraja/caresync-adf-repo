@@ -106,7 +106,7 @@
 					},
 					"activities": [
 						{
-							"name": "Set table name",
+							"name": "Set tableid",
 							"type": "SetVariable",
 							"dependsOn": [],
 							"policy": {
@@ -115,9 +115,9 @@
 							},
 							"userProperties": [],
 							"typeProperties": {
-								"variableName": "v_table_name",
+								"variableName": "v_table_id",
 								"value": {
-									"value": "@item().source_table_name",
+									"value": "@item().table_id",
 									"type": "Expression"
 								}
 							}
@@ -135,6 +135,9 @@
 		"variables": {
 			"v_table_name": {
 				"type": "String"
+			},
+			"v_table_id": {
+				"type": "Integer"
 			}
 		},
 		"annotations": []
