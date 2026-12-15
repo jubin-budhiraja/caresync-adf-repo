@@ -130,6 +130,10 @@
 									"p_table_id": {
 										"value": "@item().table_id",
 										"type": "Expression"
+									},
+									"p_run_id": {
+										"value": "@pipeline().RunId",
+										"type": "Expression"
 									}
 								}
 							}
