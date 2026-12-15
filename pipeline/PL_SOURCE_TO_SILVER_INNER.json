@@ -200,7 +200,7 @@
 				}
 			},
 			{
-				"name": "update fail status_copy1",
+				"name": "update RECORDS",
 				"type": "Script",
 				"dependsOn": [
 					{
@@ -227,7 +227,7 @@
 						{
 							"type": "Query",
 							"text": {
-								"value": "update ctrl.audit_log\nset status='failed',end_time=SYSUTCDATETIME(),\nrecords_written=@{activity('Nb_bronze_to_silver').output.runoutput}\nwhere adf_run_id='@{pipeline().parameters.p_run_id}'and table_id=@{pipeline().parameters.p_table_id}",
+								"value": "update ctrl.audit_log\nset status='SUCCESS',end_time=SYSUTCDATETIME(),\nrecords_written=@{activity('Nb_bronze_to_silver').output.runoutput}\nwhere adf_run_id='@{pipeline().parameters.p_run_id}'and table_id=@{pipeline().parameters.p_table_id}",
 								"type": "Expression"
 							}
 						}
