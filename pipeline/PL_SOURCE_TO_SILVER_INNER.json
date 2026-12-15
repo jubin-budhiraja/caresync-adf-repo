@@ -227,7 +227,7 @@
 						{
 							"type": "Query",
 							"text": {
-								"value": "update ctrl.audit_log\nset status='failed',end_time=SYSUTCDATETIME()\nwhere adf_run_id='@{pipeline().RunId}'and table_id=@{item().table_id}",
+								"value": "update ctrl.audit_log\nset status='failed',end_time=SYSUTCDATETIME(),\nrecords_written=\nwhere adf_run_id='@{pipeline().parameters.p_run_id}'and table_id=@{pipeline().parameters.p_table_id}",
 								"type": "Expression"
 							}
 						}
