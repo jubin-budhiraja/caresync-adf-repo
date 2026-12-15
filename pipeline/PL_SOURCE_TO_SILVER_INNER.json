@@ -204,6 +204,10 @@
 			"p_table_id": {
 				"type": "string",
 				"defaultValue": "1"
+			},
+			"p_run_id": {
+				"type": "string",
+				"defaultValue": "a2"
 			}
 		},
 		"variables": {
