@@ -425,7 +425,7 @@
 											"type": "DatasetReference",
 											"parameters": {
 												"ds_p_folder": {
-													"value": "@activity('Read watermark value').output.firstRow.path",
+													"value": "@activity('Read watermark value').output.firstRow.source_path",
 													"type": "Expression"
 												}
 											}
