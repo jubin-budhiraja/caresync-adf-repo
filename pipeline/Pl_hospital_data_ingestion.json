@@ -210,7 +210,7 @@
 		"parameters": {
 			"p_source_system": {
 				"type": "string",
-				"defaultValue": "neon_postgres"
+				"defaultValue": "adls_csv"
 			}
 		},
 		"variables": {
