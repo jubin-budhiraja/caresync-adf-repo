@@ -22,7 +22,10 @@
 					"value": "@dataset().ds_p_folder",
 					"type": "Expression"
 				},
-				"fileSystem": "sourcecaresync"
+				"fileSystem": {
+					"value": "@dataset().container",
+					"type": "Expression"
+				}
 			}
 		}
 	}
