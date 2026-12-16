@@ -422,7 +422,13 @@
 									"inputs": [
 										{
 											"referenceName": "DS_binary",
-											"type": "DatasetReference"
+											"type": "DatasetReference",
+											"parameters": {
+												"ds_p_folder": {
+													"value": "@activity('Read watermark value').output.firstRow.path",
+													"type": "Expression"
+												}
+											}
 										}
 									],
 									"outputs": [
