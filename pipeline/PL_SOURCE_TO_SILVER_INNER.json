@@ -81,6 +81,10 @@
 						"landingtimestamp": {
 							"value": "@variables('v_start_time')",
 							"type": "Expression"
+						},
+						"source_file_format": {
+							"value": "@coalesce(activity('read table details').output.firstRow.source_file_format,'')",
+							"type": "Expression"
 						}
 					}
 				},
