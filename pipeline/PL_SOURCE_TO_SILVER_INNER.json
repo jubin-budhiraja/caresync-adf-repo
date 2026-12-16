@@ -418,12 +418,9 @@
 											}
 										},
 										"sink": {
-											"type": "ParquetSink",
+											"type": "BinarySink",
 											"storeSettings": {
 												"type": "AzureBlobFSWriteSettings"
-											},
-											"formatSettings": {
-												"type": "ParquetWriteSettings"
 											}
 										},
 										"enableStaging": false
@@ -434,22 +431,23 @@
 											"type": "DatasetReference",
 											"parameters": {
 												"ds_p_folder": {
-													"value": "@activity('Read watermark value').output.firstRow.source_path",
+													"value": "@activity('read table details').output.firstRow.source_path",
 													"type": "Expression"
-												}
+												},
+												"container": "source"
 											}
 										}
 									],
 									"outputs": [
 										{
-											"referenceName": "DS_ADLS_Parquet",
+											"referenceName": "DS_binary",
 											"type": "DatasetReference",
 											"parameters": {
-												"container": "landing",
-												"folder": {
+												"ds_p_folder": {
 													"value": "@concat(activity('read table details').output.firstRow.source_system,\n'/',\nactivity('read table details').output.firstRow.source_table_name,\n'/',\nvariables('v_start_time'))",
 													"type": "Expression"
-												}
+												},
+												"container": "landing"
 											}
 										}
 									]

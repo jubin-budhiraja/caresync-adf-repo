@@ -8,6 +8,9 @@
 		"parameters": {
 			"ds_p_folder": {
 				"type": "string"
+			},
+			"container": {
+				"type": "string"
 			}
 		},
 		"annotations": [],
