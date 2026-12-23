@@ -91,7 +91,7 @@
 									"type": "DatasetReference",
 									"parameters": {
 										"p_file_name": {
-											"value": "@item().file",
+											"value": "@{item().file}.json",
 											"type": "Expression"
 										}
 									}
